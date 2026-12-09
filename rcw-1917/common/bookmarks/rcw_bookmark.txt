@@ -18,12 +18,6 @@ bookmarks = {
 			history = "RCW_COUNTRY_SOV"
 		}
 
-		DON = {
-			minor = no
-			ideology = neutrality
-			history = "RCW_COUNTRY_DON"
-		}
-
 		GER = {
 			minor = no
 			ideology = fascism

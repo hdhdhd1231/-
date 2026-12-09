@@ -1,9 +1,9 @@
 characters = {
-	DON_Krasnov = {
-		name = DON_Krasnov
+	SOV_Krasnov = {
+		name = SOV_Krasnov
 		portraits = {
 			civilian = {
-				large = GFX_DON_Krasnov
+				large = GFX_SOV_Krasnov
 			}
 		}
 		country_leader = {

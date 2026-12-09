@@ -125,5 +125,38 @@ ideas = {
 				production_speed_buildings_factor = 0.05
 			}
 		}
+
+		RCW_cossack_militia = {
+			picture = generic_army_problems
+
+			allowed = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				conscription_factor = 0.05
+				army_defense_factor = 0.05
+				max_planning = -0.1
+			}
+		}
+
+		RCW_cossack_army = {
+			picture = chi_war_of_resistance
+
+			allowed = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				conscription_factor = 0.10
+				army_core_attack_factor = 0.05
+				army_core_defense_factor = 0.10
+				cavalry_attack_factor = 0.10
+			}
+		}
 	}
 }
