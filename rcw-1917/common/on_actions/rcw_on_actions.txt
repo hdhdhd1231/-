@@ -1,0 +1,18 @@
+on_actions = {
+	on_game_start = {
+		effect = {
+			# Донская республика получает область Войска Донского
+			# (штат 218 «Rostov»; при желании добавьте 217 «Stalingrad»/Царицын)
+			if = {
+				limit = {
+					218 = { is_owned_by = SOV }
+				}
+				218 = {
+					set_state_owner = DON
+					set_state_controller = DON
+					add_core_of = DON
+				}
+			}
+		}
+	}
+}

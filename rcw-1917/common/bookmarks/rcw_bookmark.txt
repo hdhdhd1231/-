@@ -21,6 +21,11 @@ bookmarks = {
 			}
 		}
 
+		country = {
+			tag = DON
+			history = "RCW_COUNTRY_DON"
+		}
+
 		# другие ключевые участники эпохи (ванильные теги)
 		country = {
 			tag = GER

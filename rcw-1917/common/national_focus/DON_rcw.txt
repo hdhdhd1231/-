@@ -1,0 +1,168 @@
+focus_tree = {
+	id = RCW_DON_tree
+	country = {
+		factor = 0
+
+		modifier = {
+			add = 30
+			tag = DON
+		}
+	}
+
+	default = no
+
+	focus = {
+		id = DON_krug_spaseniya
+		icon = GFX_focus_generic_self_management
+		x = 5
+		y = 0
+		cost = 2
+
+		completion_reward = {
+			add_stability = 0.10
+			add_political_power = 50
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = DON_cossack_army
+		icon = GFX_focus_generic_allies_build_infantry
+		prerequisite = { focus = DON_krug_spaseniya }
+		x = 3
+		y = 1
+		cost = 5
+
+		completion_reward = {
+			add_ideas = DON_cossack_army
+			army_experience = 30
+			add_manpower = 50000
+		}
+	}
+
+	focus = {
+		id = DON_officers_volunteers
+		icon = GFX_focus_generic_military_academy
+		prerequisite = { focus = DON_cossack_army }
+		x = 3
+		y = 2
+		cost = 5
+
+		completion_reward = {
+			add_war_support = 0.10
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3000
+			}
+		}
+	}
+
+	focus = {
+		id = DON_cavalry
+		icon = GFX_focus_generic_army_groups
+		prerequisite = { focus = DON_officers_volunteers }
+		x = 2
+		y = 3
+		cost = 7
+
+		completion_reward = {
+			army_experience = 50
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = DON_anti_bolshevik_front
+		icon = GFX_focus_generic_danger_decrease
+		prerequisite = { focus = DON_officers_volunteers }
+		x = 4
+		y = 3
+		cost = 7
+
+		completion_reward = {
+			add_war_support = 0.15
+			SOV = {
+				add_opinion_modifier = { target = ROOT modifier = hostile_nationalism }
+			}
+			if = {
+				limit = {
+					SOV = { has_government = communism }
+				}
+				declare_war_on = {
+					target = SOV
+					type = annex_everything
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = DON_independent_path
+		icon = GFX_focus_generic_neutrality_focus
+		prerequisite = { focus = DON_krug_spaseniya }
+		mutually_exclusive = { focus = DON_join_whites }
+		x = 7
+		y = 1
+		cost = 5
+
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 75
+			set_cosmetic_tag = DON_independent
+		}
+	}
+
+	focus = {
+		id = DON_don_constitution
+		icon = GFX_focus_generic_democracy
+		prerequisite = { focus = DON_independent_path }
+		x = 7
+		y = 2
+		cost = 5
+
+		completion_reward = {
+			add_stability = 0.10
+			add_political_power = 50
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+			}
+		}
+	}
+
+	focus = {
+		id = DON_harvest_trade
+		icon = GFX_focus_generic_industry_2
+		prerequisite = { focus = DON_don_constitution }
+		x = 7
+		y = 3
+		cost = 7
+
+		completion_reward = {
+			218 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = DON_join_whites
+		icon = GFX_focus_generic_commonwealth
+		prerequisite = { focus = DON_krug_spaseniya }
+		mutually_exclusive = { focus = DON_independent_path }
+		x = 9
+		y = 1
+		cost = 5
+
+		completion_reward = {
+			add_war_support = 0.10
+			add_ideas = RCW_white_movement
+			add_opinion_modifier = { target = SOV modifier = hostile_nationalism }
+		}
+	}
+}

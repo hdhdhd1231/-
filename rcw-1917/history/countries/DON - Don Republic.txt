@@ -1,0 +1,37 @@
+DON = {
+	# ---------------------------------------------------------------
+	# Всевеликое войско Донское — казачья государственность на Дону,
+	# столица — Новочеркасск (область Войска Донского, штат 218 «Rostov»)
+	# ---------------------------------------------------------------
+
+	set_politics = {
+		ruling_party = neutrality
+		last_election = "1917.6.1"
+		election_frequency = 48
+		elections_allowed = yes
+	}
+
+	set_popularities = {
+		neutrality = 70
+		democratic = 15
+		communism = 10
+		fascism = 5
+	}
+
+	create_country_leader = {
+		name = "Пётр Краснов"
+		desc = "POLITICS_KRASNOV_DESC"
+		picture = "Portrait_DON_Krasnov"
+		expire = "1965.1.1"
+		ideology = despotism
+		traits = {
+			anti_communist
+			war_hero
+		}
+	}
+
+	1917.11.7 = {
+		add_ideas = RCW_economic_collapse
+		add_ideas = DON_cossack_militia
+	}
+}
