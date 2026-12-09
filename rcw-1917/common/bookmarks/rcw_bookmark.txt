@@ -5,46 +5,52 @@ bookmarks = {
 
 		date = 1917.11.7.1
 
-		# центр камеры — провинция в Европейской России (Москва);
-		# при необходимости замените id провинции из вашей карты
-		center = 219
+		# камера наводится на Москву (штат 219, провинция 6380)
+		center = 6380
 
-		default = yes
+		picture = "GFX_select_date_1936"
 
 		default_country = "SOV"
 
-		country = {
-			tag = SOV
-			# идея-подсказка для новичка
-			country_custom_achievement = {
-				icon = "GFX_achievement_shanghai_decree"
-			}
+		SOV = {
+			minor = no
+			ideology = neutrality
+			history = "RCW_COUNTRY_SOV"
 		}
 
-		country = {
-			tag = DON
+		DON = {
+			minor = no
+			ideology = neutrality
 			history = "RCW_COUNTRY_DON"
 		}
 
-		# другие ключевые участники эпохи (ванильные теги)
-		country = {
-			tag = GER
+		GER = {
+			minor = no
+			ideology = fascism
 			history = "RCW_COUNTRY_GER"
 		}
-		country = {
-			tag = FRA
+
+		FRA = {
+			minor = no
+			ideology = democratic
 			history = "RCW_COUNTRY_FRA"
 		}
-		country = {
-			tag = ENG
+
+		ENG = {
+			minor = no
+			ideology = democratic
 			history = "RCW_COUNTRY_ENG"
 		}
-		country = {
-			tag = POL
+
+		POL = {
+			minor = yes
+			ideology = neutrality
 			history = "RCW_COUNTRY_POL"
 		}
-		country = {
-			tag = TUR
+
+		TUR = {
+			minor = yes
+			ideology = neutrality
 			history = "RCW_COUNTRY_TUR"
 		}
 	}
