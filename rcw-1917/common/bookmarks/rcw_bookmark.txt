@@ -1,0 +1,46 @@
+bookmarks = {
+	bookmark = {
+		name = RCW_BOOKMARK_NAME
+		desc = RCW_BOOKMARK_DESC
+
+		date = 1917.11.7.1
+
+		# центр камеры — провинция в Европейской России (Москва);
+		# при необходимости замените id провинции из вашей карты
+		center = 219
+
+		default = yes
+
+		default_country = "SOV"
+
+		country = {
+			tag = SOV
+			# идея-подсказка для новичка
+			country_custom_achievement = {
+				icon = "GFX_achievement_shanghai_decree"
+			}
+		}
+
+		# другие ключевые участники эпохи (ванильные теги)
+		country = {
+			tag = GER
+			history = "RCW_COUNTRY_GER"
+		}
+		country = {
+			tag = FRA
+			history = "RCW_COUNTRY_FRA"
+		}
+		country = {
+			tag = ENG
+			history = "RCW_COUNTRY_ENG"
+		}
+		country = {
+			tag = POL
+			history = "RCW_COUNTRY_POL"
+		}
+		country = {
+			tag = TUR
+			history = "RCW_COUNTRY_TUR"
+		}
+	}
+}
