@@ -1,0 +1,162 @@
+ideas = {
+	country = {
+
+		# --------------------------- общий фон 1917 года ---------------------------
+
+		RCW_economic_collapse = {
+			picture = FRA_la_deluge
+
+			allowed = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.20
+				war_support_factor = -0.10
+				consumer_goods_factor = 0.15
+				industrial_capacity_factory = -0.25
+				industrial_capacity_dockyard = -0.25
+				production_speed_buildings_factor = -0.15
+			}
+		}
+
+		RCW_desertion = {
+			picture = generic_army_problems
+
+			allowed = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				surrender_limit = -0.1
+				max_command_power = -20
+				army_org_factor = -0.1
+			}
+		}
+
+		# ------------------------------ красные идеи -------------------------------
+
+		RCW_red_army = {
+			picture = chi_war_of_resistance
+
+			allowed = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				army_core_attack_factor = 0.05
+				army_core_defense_factor = 0.05
+				experience_gain_army_factor = 0.10
+				political_power_gain = 0.05
+			}
+		}
+
+		RCW_war_communism = {
+			picture = air_war_plans_division_focus
+
+			allowed = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = -0.20
+				production_speed_infrastructure_factor = 0.10
+				stability_factor = -0.10
+				local_resources_factor = 0.10
+			}
+		}
+
+		RCW_red_terror = {
+			picture = generic_army_problems
+
+			allowed = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.10
+				resistance_damage_to_garrison = -0.15
+				compliance_gain = 0.05
+				political_power_gain = 0.10
+			}
+		}
+
+		# ------------------------------- белые идеи --------------------------------
+
+		RCW_white_movement = {
+			picture = generic_victors_of_ww1
+
+			allowed = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_defense_factor = 0.05
+				political_power_gain = 0.10
+				conscription_factor = 0.05
+			}
+		}
+
+		RCW_entente_support = {
+			picture = air_war_plans_division_focus
+
+			allowed = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				land_doctrine_cost_factor = -0.10
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+
+		RCW_cossack_militia = {
+			picture = generic_army_problems
+
+			allowed = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				conscription_factor = 0.05
+				army_defense_factor = 0.05
+				max_planning = -0.1
+			}
+		}
+
+		RCW_cossack_army = {
+			picture = chi_war_of_resistance
+
+			allowed = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				conscription_factor = 0.10
+				army_core_attack_factor = 0.05
+				army_core_defense_factor = 0.10
+				cavalry_attack_factor = 0.10
+			}
+		}
+	}
+}

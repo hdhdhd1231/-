@@ -1,0 +1,137 @@
+add_namespace = rcw
+
+# ============================== 1. Февральская революция ==============================
+country_event = {
+	id = rcw.1
+	title = rcw.1.t
+	desc = rcw.1.d
+	picture = GFX_report_event_soviet_tanks_prague
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SOV
+		date > 1917.3.8.1
+	}
+
+	mean_time_to_happen = {
+		days = 2
+	}
+
+	option = {
+		name = rcw.1.a
+		# Отречение Николая II. Временное правительство берёт власть.
+		add_stability = -0.15
+		add_war_support = -0.05
+		add_political_power = -50
+	}
+}
+
+# ============================== 2. Октябрьская революция ==============================
+country_event = {
+	id = rcw.2
+	title = rcw.2.t
+	desc = rcw.2.d
+	picture = GFX_report_event_soviet_tanks_prague
+
+	fire_only_once = yes
+
+	option = {
+		name = rcw.2.a
+		# Власть Советам!
+		add_war_support = 0.05
+		add_political_power = 50
+	}
+}
+
+# ============================== 3. Декрет о мире ======================================
+country_event = {
+	id = rcw.3
+	title = rcw.3.t
+	desc = rcw.3.d
+	picture = GFX_report_event_soviet_tanks_prague
+
+	fire_only_once = yes
+
+	option = {
+		name = rcw.3.a
+		# Предложить всем воюющим державам мир без аннексий
+		add_war_support = -0.10
+		add_stability = 0.05
+	}
+}
+
+# ============================== 4. Брестский мир ======================================
+country_event = {
+	id = rcw.4
+	title = rcw.4.t
+	desc = rcw.4.d
+	picture = GFX_report_event_soviet_tanks_prague
+
+	fire_only_once = yes
+
+	option = {
+		name = rcw.4.a
+		# Подписать мир на тяжёлых условиях
+		add_political_power = 100
+		add_stability = -0.05
+		# TODO: с DLC ванильной карты — передать западные государства GER через effect
+	}
+
+	option = {
+		name = rcw.4.b
+		# «Ни мира, ни войны» — продолжить войну
+		add_war_support = 0.10
+		add_stability = -0.10
+		add_political_power = -100
+	}
+}
+
+# ============================== 5. Разгон Учредительного собрания =====================
+country_event = {
+	id = rcw.5
+	title = rcw.5.t
+	desc = rcw.5.d
+	picture = GFX_report_event_soviet_tanks_prague
+
+	fire_only_once = yes
+
+	option = {
+		name = rcw.5.a
+		add_stability = -0.05
+		add_political_power = 25
+	}
+}
+
+# ============================== 6. Белое движение собирает силы =======================
+country_event = {
+	id = rcw.6
+	title = rcw.6.t
+	desc = rcw.6.d
+	picture = GFX_report_event_soviet_tanks_prague
+
+	fire_only_once = yes
+
+	option = {
+		name = rcw.6.a
+		add_war_support = 0.10
+		army_experience = 25
+	}
+}
+
+# ============================== 7. Конец Гражданской войны ============================
+country_event = {
+	id = rcw.7
+	title = rcw.7.t
+	desc = rcw.7.d
+	picture = GFX_report_event_soviet_tanks_prague
+
+	fire_only_once = yes
+
+	option = {
+		name = rcw.7.a
+		add_stability = 0.15
+		add_political_power = 150
+		remove_ideas = RCW_economic_collapse
+	}
+}

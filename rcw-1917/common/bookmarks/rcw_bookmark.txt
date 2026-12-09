@@ -1,0 +1,51 @@
+bookmarks = {
+	bookmark = {
+		name = RCW_BOOKMARK_NAME
+		desc = RCW_BOOKMARK_DESC
+
+		date = 1917.11.7.1
+
+		# камера наводится на Москву (штат 219, провинция 6380)
+		center = 6380
+
+		picture = "GFX_select_date_1936"
+
+		default_country = "SOV"
+
+		SOV = {
+			minor = no
+			ideology = neutrality
+			history = "RCW_COUNTRY_SOV"
+		}
+
+		GER = {
+			minor = no
+			ideology = fascism
+			history = "RCW_COUNTRY_GER"
+		}
+
+		FRA = {
+			minor = no
+			ideology = democratic
+			history = "RCW_COUNTRY_FRA"
+		}
+
+		ENG = {
+			minor = no
+			ideology = democratic
+			history = "RCW_COUNTRY_ENG"
+		}
+
+		POL = {
+			minor = yes
+			ideology = neutrality
+			history = "RCW_COUNTRY_POL"
+		}
+
+		TUR = {
+			minor = yes
+			ideology = neutrality
+			history = "RCW_COUNTRY_TUR"
+		}
+	}
+}
