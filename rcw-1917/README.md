@@ -27,7 +27,7 @@
 | `common/country_tags/rcw_countries.txt` | регистрация тега DON (ссылка на файл страны) |
 | `common/countries/DON.txt`, `common/countries/colors.txt`, `common/countries/cosmetic.txt` | файл страны: графическая культура; цвет на карте (синий Дона); цвет косметического тега DON_independent |
 | `common/national_focus/DON_rcw.txt` | дерево фокусов Дона: казачья армия, конница, антибольшевистский фронт, «Самостоятельный Дон» / союз с белыми |
-| `common/on_actions/rcw_on_actions.txt` | при старте игры штат 218 «Rostov» (область Войска Донского) передаётся Дону с ядром |
+| `history/states/218-Rostov.txt` | штат 218 «Rostov» (область Войска Донского, 9 провинций) — владелец DON, ядро DON+SOV, Ростов 15 ОП |
 | `gfx/flags/DON*.tga` | флаг Дона (сине-жёлто-красный триколор), 93×64, 32-бит TGA без RLE, нижне-левый origin — по требованиям игры |
 | `common/characters/DON.txt`, `interface/DON_portraits.gfx` | лидер по новой системе персонажей (как в современных модах): Краснов + спрайт портрета |
 | `gfx/leaders/DON/Portrait_DON_Krasnov.tga` | портрет лидера (194×282; плейсхолдер — замените рисованным артом) |
