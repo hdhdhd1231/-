@@ -1,0 +1,16 @@
+characters = {
+	DON_Krasnov = {
+		name = DON_Krasnov
+		portraits = {
+			civilian = {
+				large = GFX_DON_Krasnov
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { dictator war_hero }
+		}
+	}
+}

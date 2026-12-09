@@ -14,7 +14,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_february_revolution
-		icon = GFX_focus_generic_strike_at_democracy1
+		icon = GFX_goal_generic_national_unity
 		x = 7
 		y = 0
 		cost = 1
@@ -34,7 +34,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_october_revolution
-		icon = GFX_focus_generic_communist_propaganda
+		icon = GFX_goal_generic_political_pressure
 		prerequisite = { focus = RCW_february_revolution }
 		mutually_exclusive = { focus = RCW_constituent_assembly }
 		x = 4
@@ -59,7 +59,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_peace_decree
-		icon = GFX_focus_generic_treaty
+		icon = GFX_goal_generic_forceful_treaty
 		prerequisite = { focus = RCW_october_revolution }
 		x = 2
 		y = 2
@@ -75,7 +75,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_brest_litovsk
-		icon = GFX_focus_generic_danger_decrease
+		icon = GFX_goal_generic_forceful_treaty
 		prerequisite = { focus = RCW_peace_decree }
 		x = 1
 		y = 3
@@ -91,7 +91,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_red_army
-		icon = GFX_focus_generic_military_academy
+		icon = GFX_goal_generic_army_doctrines
 		prerequisite = { focus = RCW_october_revolution }
 		x = 4
 		y = 2
@@ -105,7 +105,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_vsevobuch
-		icon = GFX_focus_generic_allies_build_infantry
+		icon = GFX_goal_generic_allies_build_infantry
 		prerequisite = { focus = RCW_red_army }
 		x = 4
 		y = 3
@@ -119,7 +119,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_war_communism
-		icon = GFX_focus_generic_industry_2
+		icon = GFX_goal_generic_production2
 		prerequisite = { focus = RCW_red_army }
 		x = 6
 		y = 3
@@ -132,7 +132,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_prodrazvyorstka
-		icon = GFX_focus_generic_concessions
+		icon = GFX_goal_generic_production
 		prerequisite = { focus = RCW_war_communism }
 		x = 6
 		y = 4
@@ -149,7 +149,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_red_terror
-		icon = GFX_focus_generic_self_management
+		icon = GFX_goal_generic_small_arms
 		prerequisite = { focus = RCW_red_army }
 		mutually_exclusive = { focus = RCW_constituent_coalition }
 		x = 5
@@ -163,7 +163,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_world_revolution
-		icon = GFX_focus_generic_war_propaganda
+		icon = GFX_goal_generic_demand_territory
 		prerequisite = { focus = RCW_red_terror }
 		mutually_exclusive = { focus = RCW_socialism_one_country }
 		x = 5
@@ -185,7 +185,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_socialism_one_country
-		icon = GFX_focus_generic_industry_3
+		icon = GFX_goal_generic_construction2
 		prerequisite = { focus = RCW_red_terror }
 		mutually_exclusive = { focus = RCW_world_revolution }
 		x = 7
@@ -203,7 +203,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_constituent_assembly
-		icon = GFX_focus_generic_democracy
+		icon = GFX_goal_support_democracy
 		prerequisite = { focus = RCW_february_revolution }
 		mutually_exclusive = { focus = RCW_october_revolution }
 		x = 10
@@ -224,7 +224,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_constituent_coalition
-		icon = GFX_focus_generic_neutrality_focus
+		icon = GFX_goal_generic_neutrality_focus
 		prerequisite = { focus = RCW_constituent_assembly }
 		mutually_exclusive = { focus = RCW_red_terror }
 		x = 9
@@ -239,7 +239,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_white_officer_corps_placeholder
-		icon = GFX_focus_generic_army_groups
+		icon = GFX_goal_generic_army_motorized
 		prerequisite = { focus = RCW_constituent_assembly }
 		x = 12
 		y = 2
@@ -253,7 +253,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_entente_aid
-		icon = GFX_focus_generic_allies_build_infantry
+		icon = GFX_goal_generic_allies_build_infantry
 		prerequisite = { focus = RCW_white_officer_corps_placeholder }
 		x = 12
 		y = 3
@@ -271,7 +271,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_united_russia
-		icon = GFX_focus_generic_commonwealth
+		icon = GFX_goal_generic_military_sphere
 		prerequisite = { focus = RCW_entente_aid }
 		x = 12
 		y = 4
@@ -285,7 +285,7 @@ focus_tree = {
 
 	focus = {
 		id = RCW_white_victory
-		icon = GFX_focus_generic_victory
+		icon = GFX_goal_generic_military_sphere
 		prerequisite = { focus = RCW_united_russia }
 		prerequisite = { focus = RCW_entente_aid }
 		x = 12

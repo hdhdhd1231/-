@@ -1,0 +1,7 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_DON_Krasnov"
+		texturefile = "gfx/leaders/DON/Portrait_DON_Krasnov.tga"
+	}
+}

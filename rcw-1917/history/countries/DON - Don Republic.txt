@@ -18,17 +18,7 @@ DON = {
 		fascism = 5
 	}
 
-	create_country_leader = {
-		name = "Пётр Краснов"
-		desc = "POLITICS_KRASNOV_DESC"
-		picture = "Portrait_DON_Krasnov"
-		expire = "1965.1.1"
-		ideology = despotism
-		traits = {
-			anti_communist
-			war_hero
-		}
-	}
+	recruit_character = DON_Krasnov
 
 	1917.11.7 = {
 		add_ideas = RCW_economic_collapse

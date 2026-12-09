@@ -2,7 +2,7 @@ ideas = {
 	country = {
 
 		DON_cossack_militia = {
-			picture = generic_cavalry
+			picture = generic_army_problems
 
 			allowed = {
 				always = yes
@@ -18,7 +18,7 @@ ideas = {
 		}
 
 		DON_cossack_army = {
-			picture = soviet_cavalry
+			picture = chi_war_of_resistance
 
 			allowed = {
 				always = yes

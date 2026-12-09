@@ -5,7 +5,7 @@ country_event = {
 	id = rcw.1
 	title = rcw.1.t
 	desc = rcw.1.d
-	picture = GFX_report_event_generic_political_1
+	picture = GFX_report_event_soviet_tanks_prague
 
 	fire_only_once = yes
 
@@ -49,7 +49,7 @@ country_event = {
 	id = rcw.3
 	title = rcw.3.t
 	desc = rcw.3.d
-	picture = GFX_report_event_generic_sign_treaty
+	picture = GFX_report_event_soviet_tanks_prague
 
 	fire_only_once = yes
 
@@ -66,7 +66,7 @@ country_event = {
 	id = rcw.4
 	title = rcw.4.t
 	desc = rcw.4.d
-	picture = GFX_report_event_generic_sign_treaty2
+	picture = GFX_report_event_soviet_tanks_prague
 
 	fire_only_once = yes
 
@@ -92,7 +92,7 @@ country_event = {
 	id = rcw.5
 	title = rcw.5.t
 	desc = rcw.5.d
-	picture = GFX_report_event_generic_parliament
+	picture = GFX_report_event_soviet_tanks_prague
 
 	fire_only_once = yes
 
@@ -108,7 +108,7 @@ country_event = {
 	id = rcw.6
 	title = rcw.6.t
 	desc = rcw.6.d
-	picture = GFX_report_event_generic_army
+	picture = GFX_report_event_soviet_tanks_prague
 
 	fire_only_once = yes
 
@@ -124,7 +124,7 @@ country_event = {
 	id = rcw.7
 	title = rcw.7.t
 	desc = rcw.7.d
-	picture = GFX_report_event_generic_victory
+	picture = GFX_report_event_soviet_tanks_prague
 
 	fire_only_once = yes
 

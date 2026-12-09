@@ -13,7 +13,7 @@ focus_tree = {
 
 	focus = {
 		id = DON_krug_spaseniya
-		icon = GFX_focus_generic_self_management
+		icon = GFX_goal_generic_small_arms
 		x = 5
 		y = 0
 		cost = 2
@@ -27,7 +27,7 @@ focus_tree = {
 
 	focus = {
 		id = DON_cossack_army
-		icon = GFX_focus_generic_allies_build_infantry
+		icon = GFX_goal_generic_allies_build_infantry
 		prerequisite = { focus = DON_krug_spaseniya }
 		x = 3
 		y = 1
@@ -42,7 +42,7 @@ focus_tree = {
 
 	focus = {
 		id = DON_officers_volunteers
-		icon = GFX_focus_generic_military_academy
+		icon = GFX_goal_generic_army_doctrines
 		prerequisite = { focus = DON_cossack_army }
 		x = 3
 		y = 2
@@ -59,7 +59,7 @@ focus_tree = {
 
 	focus = {
 		id = DON_cavalry
-		icon = GFX_focus_generic_army_groups
+		icon = GFX_goal_generic_army_motorized
 		prerequisite = { focus = DON_officers_volunteers }
 		x = 2
 		y = 3
@@ -73,7 +73,7 @@ focus_tree = {
 
 	focus = {
 		id = DON_anti_bolshevik_front
-		icon = GFX_focus_generic_danger_decrease
+		icon = GFX_goal_generic_forceful_treaty
 		prerequisite = { focus = DON_officers_volunteers }
 		x = 4
 		y = 3
@@ -98,7 +98,7 @@ focus_tree = {
 
 	focus = {
 		id = DON_independent_path
-		icon = GFX_focus_generic_neutrality_focus
+		icon = GFX_goal_generic_neutrality_focus
 		prerequisite = { focus = DON_krug_spaseniya }
 		mutually_exclusive = { focus = DON_join_whites }
 		x = 7
@@ -114,7 +114,7 @@ focus_tree = {
 
 	focus = {
 		id = DON_don_constitution
-		icon = GFX_focus_generic_democracy
+		icon = GFX_goal_support_democracy
 		prerequisite = { focus = DON_independent_path }
 		x = 7
 		y = 2
@@ -132,7 +132,7 @@ focus_tree = {
 
 	focus = {
 		id = DON_harvest_trade
-		icon = GFX_focus_generic_industry_2
+		icon = GFX_goal_generic_production2
 		prerequisite = { focus = DON_don_constitution }
 		x = 7
 		y = 3
@@ -152,7 +152,7 @@ focus_tree = {
 
 	focus = {
 		id = DON_join_whites
-		icon = GFX_focus_generic_commonwealth
+		icon = GFX_goal_generic_military_sphere
 		prerequisite = { focus = DON_krug_spaseniya }
 		mutually_exclusive = { focus = DON_independent_path }
 		x = 9

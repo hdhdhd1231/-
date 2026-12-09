@@ -4,7 +4,7 @@ ideas = {
 		# --------------------------- общий фон 1917 года ---------------------------
 
 		RCW_economic_collapse = {
-			picture = generic_air_casualties
+			picture = FRA_la_deluge
 
 			allowed = {
 				always = yes
@@ -23,7 +23,7 @@ ideas = {
 		}
 
 		RCW_desertion = {
-			picture = generic_manpower
+			picture = generic_army_problems
 
 			allowed = {
 				always = yes
@@ -41,7 +41,7 @@ ideas = {
 		# ------------------------------ красные идеи -------------------------------
 
 		RCW_red_army = {
-			picture = soviet_cavalry
+			picture = chi_war_of_resistance
 
 			allowed = {
 				always = yes
@@ -58,7 +58,7 @@ ideas = {
 		}
 
 		RCW_war_communism = {
-			picture = generic_industry_2
+			picture = air_war_plans_division_focus
 
 			allowed = {
 				always = yes
@@ -75,7 +75,7 @@ ideas = {
 		}
 
 		RCW_red_terror = {
-			picture = generic_manpower_3
+			picture = generic_army_problems
 
 			allowed = {
 				always = yes
@@ -94,7 +94,7 @@ ideas = {
 		# ------------------------------- белые идеи --------------------------------
 
 		RCW_white_movement = {
-			picture = generic_army_group
+			picture = generic_victors_of_ww1
 
 			allowed = {
 				always = yes
@@ -111,7 +111,7 @@ ideas = {
 		}
 
 		RCW_entente_support = {
-			picture = generic_air_bonus
+			picture = air_war_plans_division_focus
 
 			allowed = {
 				always = yes
