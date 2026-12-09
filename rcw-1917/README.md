@@ -24,10 +24,11 @@
 | `events/rcw_events.txt` | 7 событий: Февраль → Октябрь → Декрет о мире → Брест → Учредительное собрание → мобилизация белых → финал |
 | `history/countries/SOV - Russia.txt` | Россия на 1917 год: партии, популярности, стартовые идеи |
 | `history/countries/DON - Don Republic.txt` | **Новая страна — Всевеликое войско Донское (DON)**: атаман Пётр Краснов, политика, идеи |
-| `common/country_tags/rcw_countries.txt`, `common/country_names/countries_rcw.txt` | регистрация тега DON и имена страны по идеологиям |
+| `common/country_tags/rcw_countries.txt` | регистрация тега DON (ссылка на файл страны) |
+| `common/countries/DON.txt`, `common/countries/colors.txt` | файл страны: графическая культура и цвет на карте (синий Дона), косметический тег DON_independent |
 | `common/national_focus/DON_rcw.txt` | дерево фокусов Дона: казачья армия, конница, антибольшевистский фронт, «Самостоятельный Дон» / союз с белыми |
 | `common/on_actions/rcw_on_actions.txt` | при старте игры штат 218 «Rostov» (область Войска Донского) передаётся Дону с ядром |
-| `gfx/flags/DON*.tga` | флаг Дона (сине-жёлто-красный триколор), 93×64 |
+| `gfx/flags/DON*.tga` | флаг Дона (сине-жёлто-красный триколор), 93×64, 32-бит TGA без RLE, нижне-левый origin — по требованиям игры |
 | `gfx/leaders/DON/Portrait_DON_Krasnov.tga` | портрет лидера (194×282; плейсхолдер — замените рисованным артом) |
 | `localisation/russian/rcw_l_russian.yml` | русская локализация (UTF-8 с BOM) |
 | `map/README-КАРТА.md` | пошаговый гайд: как нарисовать и подключить кастомную карту «Российская империя + часть Европы» |
