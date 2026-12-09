@@ -3,8 +3,3 @@ DON = {
 	color = rgb { 0 80 180 }
 	color_ui = rgb { 0 110 210 }
 }
-
-# косметические теги
-DON_independent = {
-	color = rgb { 0 80 180 }
-}
